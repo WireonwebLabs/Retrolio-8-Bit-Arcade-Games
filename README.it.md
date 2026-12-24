@@ -1,16 +1,16 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Retrolio app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Retrolio app icon" />
 </p>
 
 <h1 align="center">Retrolio: 8-Bit Arcade Games</h1>
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Retrolio-8-Bit-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Retrolio-8-Bit-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Retrolio** — Play classic 8-bit arcade games, action, racers, and jet fights.
+**Retrolio** — Gioca ai classici giochi arcade a 8 bit, azione, corse e combattimenti aerei.
 
-[**⬇ Download Retrolio APK**](https://github.com/WireonwebLabs/Retrolio-8-Bit-Arcade-Games/releases/download/v15/Retrolio-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Retrolio-8-Bit-Arcade-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/retrolio)
+[**⬇ Scarica Retrolio APK**](https://github.com/WireonwebLabs/Retrolio-8-Bit-Arcade-Games/releases/download/v15/Retrolio-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/Retrolio-8-Bit-Arcade-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/retrolio)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Retrolio banner" />
@@ -22,12 +22,11 @@
 
 ## Funzionalità
 
-- **Key Features & Arcade Highlights:** Comprehensive 8-Bit Library: Access a wide selection of original 8-bit styled games spanning action, driving, flying, and platforming genres.
-- **Responsive Touch Controls:** Enjoy customizable virtual touch layouts optimized for precise movement, jumping, and rapid firing mechanics.
-- **Seamless Session Progress:** Pause and resume your progress at any moment with automatic session tracking and quick reloads.
-- **Storage-Friendly Architecture:** Engineered for efficient local storage usage, ensuring quick download times and minimal device memory footprint.
-- **Smooth Performance:** Optimized rendering pipeline keeps frame rates consistent and input latency low across all supported screen sizes.
-- **Discover Classic Gaming Genres:** Action & Platforming: Navigate challenging courses, leap across dynamic obstacles, and engage in classic side-scrolling combat across varied retro environments.
+- **Controlli touch reattivi:** Goditi layout touch virtuali personalizzabili ottimizzati per movimenti precisi, salti e meccaniche di fuoco rapido.
+- **Avanzamento della sessione senza interruzioni:** Metti in pausa e riprendi i tuoi progressi in qualsiasi momento con il monitoraggio automatico della sessione e ricariche rapide.
+- **Architettura favorevole allo storage:** Progettato per un utilizzo efficiente dell'archiviazione locale, garantendo tempi di download rapidi e ingombro minimo della memoria del dispositivo.
+- **Prestazioni fluide:** La pipeline di rendering ottimizzata mantiene i frame rate costanti e la latenza di input bassa su tutte le dimensioni dello schermo supportate.
+- **Azione e piattaforma:** Percorri percorsi impegnativi, salta attraverso ostacoli dinamici e affronta classici combattimenti a scorrimento laterale in vari ambienti retrò.
 
 ## Come installare
 
@@ -40,4 +39,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: retrolio, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Parole chiave: retrolio, retrò e arcade, giochi Android, giochi retrò, porticato, giochi mobili, scaricare l'apk</sub>

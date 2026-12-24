@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Retrolio app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Retrolio app icon" />
 </p>
 
 <h1 align="center">Retrolio: 8-Bit Arcade Games</h1>
@@ -22,12 +22,11 @@
 
 ## Features
 
-- **Key Features & Arcade Highlights:** Comprehensive 8-Bit Library: Access a wide selection of original 8-bit styled games spanning action, driving, flying, and platforming genres.
 - **Responsive Touch Controls:** Enjoy customizable virtual touch layouts optimized for precise movement, jumping, and rapid firing mechanics.
 - **Seamless Session Progress:** Pause and resume your progress at any moment with automatic session tracking and quick reloads.
 - **Storage-Friendly Architecture:** Engineered for efficient local storage usage, ensuring quick download times and minimal device memory footprint.
 - **Smooth Performance:** Optimized rendering pipeline keeps frame rates consistent and input latency low across all supported screen sizes.
-- **Discover Classic Gaming Genres:** Action & Platforming: Navigate challenging courses, leap across dynamic obstacles, and engage in classic side-scrolling combat across varied retro environments.
+- **Action & Platforming:** Navigate challenging courses, leap across dynamic obstacles, and engage in classic side-scrolling combat across varied retro environments.
 
 ## How to install
 
